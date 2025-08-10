@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\services\\calllogdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\services\\calllogdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\database\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\database\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\services\\billdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\services\\billdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\billdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\billdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\complaintscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\complaintscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\customeridentificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\customeridentificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\autorectifiercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\autorectifiercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\smsconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\smsconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\loadsheddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\loadsheddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\menucountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\menucountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\services\\languageinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\services\\languageinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\services\\customeridentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\services\\customeridentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\models\\jwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\models\\jwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|e:\\backup\\ke\\chthonic\\ke-chthonic\\kemicroservices\\kemicroservices\\services\\getcomplaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53A489A-2288-45AB-8880-49DF22E2AD39}|KEMicroservices\\KEMicroservices.csproj|solutionrelative:kemicroservices\\services\\getcomplaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CallLogData.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\CallLogData.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Services\\CallLogData.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\CallLogData.cs",
+              "RelativeToolTip": "KEMicroservices\\Services\\CallLogData.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T09:50:54.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\appsettings.json",
+              "RelativeDocumentMoniker": "KEMicroservices\\appsettings.json",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\appsettings.json",
+              "RelativeToolTip": "KEMicroservices\\appsettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-20T11:25:21.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Program.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Program.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Program.cs",
+              "RelativeToolTip": "KEMicroservices\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T11:25:10.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BillDetail.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\BillDetail.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Services\\BillDetail.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\BillDetail.cs",
+              "RelativeToolTip": "KEMicroservices\\Services\\BillDetail.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T06:46:08.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ComplaintsController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\ComplaintsController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\ComplaintsController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\ComplaintsController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\ComplaintsController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAuwKAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T06:23:06.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Startup.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Startup.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Startup.cs",
+              "RelativeToolTip": "KEMicroservices\\Startup.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAjwHwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T13:28:26.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutoRectifierController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\AutoRectifierController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\AutoRectifierController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\AutoRectifierController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\AutoRectifierController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:17:15.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BillDetailController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\BillDetailController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\BillDetailController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\BillDetailController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\BillDetailController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDAAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:17:14.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SMSConfigurationController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\SMSConfigurationController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\SMSConfigurationController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\SMSConfigurationController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\SMSConfigurationController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:17:10.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoadSheddingController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\LoadSheddingController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\LoadSheddingController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\LoadSheddingController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\LoadSheddingController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:17:04.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Database\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Database\\DatabaseContext.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Database\\DatabaseContext.cs",
+              "RelativeToolTip": "KEMicroservices\\Database\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:52:26.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerIdentificationController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\CustomerIdentificationController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\CustomerIdentificationController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\CustomerIdentificationController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\CustomerIdentificationController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:16:59.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuCountController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\MenuCountController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\MenuCountController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\MenuCountController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\MenuCountController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:17:02.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:51:56.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Controllers\\FeedbackController.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "KEMicroservices\\Controllers\\FeedbackController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T10:16:58.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LanguageInfo.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\LanguageInfo.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Services\\LanguageInfo.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\LanguageInfo.cs",
+              "RelativeToolTip": "KEMicroservices\\Services\\LanguageInfo.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:54:07.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerIdentification.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\CustomerIdentification.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Services\\CustomerIdentification.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\CustomerIdentification.cs",
+              "RelativeToolTip": "KEMicroservices\\Services\\CustomerIdentification.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAowDsAAAB1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:53:05.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JwtToken.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Models\\JwtToken.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Models\\JwtToken.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Models\\JwtToken.cs",
+              "RelativeToolTip": "KEMicroservices\\Models\\JwtToken.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:52:52.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetComplaints.cs",
+              "DocumentMoniker": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\GetComplaints.cs",
+              "RelativeDocumentMoniker": "KEMicroservices\\Services\\GetComplaints.cs",
+              "ToolTip": "E:\\Backup\\KE\\Chthonic\\KE-Chthonic\\KEMicroservices\\KEMicroservices\\Services\\GetComplaints.cs",
+              "RelativeToolTip": "KEMicroservices\\Services\\GetComplaints.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T09:52:39.237Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿using KEMicroservices.Models;
+using KEMicroservices.RequestModels;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace KEMicroservices.Interfaces
+{
+    public interface IJwtHandler
+    {
+        JwtToken generateToken(Authentication auth);
+    }
+}

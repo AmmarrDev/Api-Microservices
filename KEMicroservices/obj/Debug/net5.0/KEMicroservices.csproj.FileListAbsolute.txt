@@ -1,0 +1,377 @@
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.exe
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.deps.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.dev.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfoInputs.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfo.cs
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CoreCompileInputs.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.Manifest.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.xml
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\scopedcss\bundle\KEMicroservices.styles.css
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.RazorTargetAssemblyInfo.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CopyComplete
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.genruntimeconfig.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Humanizer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Identity.Client.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Runtime.Caching.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.config
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\log4net.config
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\appsettings.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.exe
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.deps.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.dev.json
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Humanizer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\log4net.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.Identity.Client.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\System.Runtime.Caching.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csprojAssemblyReference.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfoInputs.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfo.cs
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CoreCompileInputs.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.Manifest.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.xml
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\scopedcss\bundle\KEMicroservices.styles.css
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.RazorTargetAssemblyInfo.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CopyComplete
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\obj\Debug\net5.0\KEMicroservices.genruntimeconfig.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices_BK\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\NwRfcNet.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csprojAssemblyReference.cache
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Pipelines.Sockets.Unofficial.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\StackExchange.Redis.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.Bson.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Oracle.ManagedDataAccess.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.Protocols.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+C:\Users\Abdullah Qamar\Documents\Visual Studio 2019\Projects\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfoInputs.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfo.cs
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CoreCompileInputs.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cs
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.dll
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\ref\KEMicroservices.dll
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.config
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.Development.json
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.json
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.exe
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.deps.json
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.json
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.dev.json
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\ref\KEMicroservices.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Humanizer.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.JsonPatch.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Data.SqlClient.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Identity.Client.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Logging.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.OpenApi.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.Bson.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\NwRfcNet.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Oracle.ManagedDataAccess.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Pipelines.Sockets.Unofficial.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\StackExchange.Redis.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Configuration.ConfigurationManager.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.PerformanceCounter.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.Protocols.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Runtime.Caching.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Security.Cryptography.ProtectedData.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.Diagnostics.PerformanceCounter.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.Manifest.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.xml
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\scopedcss\bundle\KEMicroservices.styles.css
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.RazorTargetAssemblyInfo.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CopyComplete
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.genruntimeconfig.cache
+E:\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csprojAssemblyReference.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.config
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.Development.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\libman.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.exe
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.deps.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.dev.json
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\ref\KEMicroservices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Humanizer.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Data.SqlClient.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Identity.Client.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.Bson.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\NwRfcNet.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Oracle.ManagedDataAccess.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Pipelines.Sockets.Unofficial.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\StackExchange.Redis.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Configuration.ConfigurationManager.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.PerformanceCounter.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.Protocols.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Runtime.Caching.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.Diagnostics.PerformanceCounter.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.AssemblyReference.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfoInputs.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfo.cs
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CoreCompileInputs.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cs
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.Manifest.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.xml
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\scopedcss\bundle\KEMicroservices.styles.css
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.RazorTargetAssemblyInfo.cache
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CopyComplete
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\ref\KEMicroservices.dll
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.pdb
+D:\Projects\KE\KEMicroservices\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.genruntimeconfig.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.config
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\appsettings.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\libman.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.exe
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.deps.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.runtimeconfig.dev.json
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Humanizer.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\log4net.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.Identity.Client.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Newtonsoft.Json.Bson.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\NwRfcNet.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Oracle.ManagedDataAccess.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Pipelines.Sockets.Unofficial.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\StackExchange.Redis.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.DirectoryServices.Protocols.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Runtime.Caching.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\bin\Debug\net5.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfoInputs.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.AssemblyInfo.cs
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CoreCompileInputs.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.Manifest.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\staticwebassets\KEMicroservices.StaticWebAssets.xml
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\scopedcss\bundle\KEMicroservices.styles.css
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.RazorTargetAssemblyInfo.cache
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.csproj.CopyComplete
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\ref\KEMicroservices.dll
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.pdb
+C:\Users\Ibrahim Aziz\Desktop\KEMicroservices\KEMicroservices\obj\Debug\net5.0\KEMicroservices.genruntimeconfig.cache
